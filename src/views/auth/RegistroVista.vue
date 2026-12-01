@@ -757,7 +757,9 @@ const esSedeRestringida = computed(() => idSede.value === 22
 || idSede.value === 9 
 || idSede.value === 10 
 || idSede.value === 11 
-|| idSede.value === 12)
+|| idSede.value === 12
+|| idSede.value === 15
+|| idSede.value === 18)
 
 const buscandoDoc = ref(false)
 const formularioListo = ref(false)
