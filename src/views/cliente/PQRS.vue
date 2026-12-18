@@ -91,8 +91,7 @@
                                 </span>
                             </td>
                             <td class="px-4 py-3 max-w-[220px]">
-                                <span class="block truncate text-[0.82rem] text-gray-600">{{ pqrs.Descripcion ?? '—'
-                                }}</span>
+                                <span class="block truncate text-[0.82rem] text-gray-600">{{ pqrs.Descripcion ?? '—'}}</span>
                             </td>
                             <td class="px-4 py-3 whitespace-nowrap">
                                 <span class="inline-flex items-center gap-1 text-[0.8rem] font-extrabold" :class="{
@@ -219,10 +218,10 @@
                                     class="text-[0.63rem] font-black uppercase tracking-[0.08em] text-[#0D291C] opacity-60 pl-[2px]">Descripción
                                     *</label>
                                 <span class="text-[0.58rem] font-semibold text-[#0D291C] opacity-35">{{
-                                    fN.Descripcion.length }}/250</span>
+                                    fN.Descripcion.length }}/500</span>
                             </div>
                             <textarea v-model="fN.Descripcion" class="pqrs-input resize-y min-h-[90px]"
-                                placeholder="Describe con deta..." rows="3" maxlength="250" />
+                                placeholder="Describe con deta..." rows="3" maxlength="500" />
                         </div>
 
                         <!-- Mensualidad relacionada -->

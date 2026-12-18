@@ -100,8 +100,10 @@ class MensualidadesService {
   }
 
   // POST /v1/mensualidades/clientes/agregar-mensualidad
-  // Body: { Codigo, Documento, Email, IdEstacionamiento, NombreApellidos, Placa1, Telefono, Nit?, NombreEmpresa?, Placa2? }
-  // 201 éxito | 400 datos inválidos o código no reconocido | 401 no autorizado
+  // Body: { Documento, Nombres, Apellidos, Email, Telefono, IdEstacionamiento,
+  //         Estado, Sincronizacion, Old, IdTarjeta?, IdAutorizacion?, FechaInicio?,
+  //         FechaFin?, Placa1-5?, EstudianteUcc, CodigoEstudianteUCC?, TipoUcc? }
+  // 201 éxito | 400 datos inválidos | 401 no autorizado | 409 documento/correo duplicado
   async agregarMensualidad(payload) {
     try {
       const { data } = await api.post(

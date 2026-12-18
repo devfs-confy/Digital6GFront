@@ -34,7 +34,7 @@
                         Descargar QR
                     </button>
 
-                    <button v-if="mostrarConsultar" @click="consultarPago" :disabled="consultando || !referencia"
+                    <!-- <button v-if="mostrarConsultar" @click="consultarPago" :disabled="consultando || !referencia"
                         class="breb-btn breb-btn--consultar">
                         <svg v-if="!consultando" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 24 24">
                             <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z" />
@@ -42,7 +42,7 @@
                         </svg>
                         <div v-else class="breb-spinner" />
                         {{ consultando ? 'Consultando...' : 'Consultar pago' }}
-                    </button>
+                    </button> -->
 
                     <div v-if="mensajeEstado" class="breb-estado" :class="`breb-estado--${tipoEstado}`">
                         {{ mensajeEstado }}
@@ -228,6 +228,7 @@ const conectarSocket = () => {
 
     const wsUrl = import.meta.env.VITE_WS_URL
     socket.value = io(`${wsUrl}/pagos-breb`, {
+        path: '/socket.io/',
         auth: { token: authStore.token },
         query: { requestId: props.invoiceNum },
         transports: ['websocket', 'polling'],

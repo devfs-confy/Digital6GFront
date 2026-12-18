@@ -9,11 +9,14 @@
         <!-- Header -->
         <AdminPageHeader title="Mis Mensualidades" />
 
-        <!-- <button @click="modalCodigo = true"
-                class="flex items-center gap-1.5 bg-[#0D291C] text-[#7FD344] text-xs sm:text-sm font-bold px-3 sm:px-4 py-2 rounded-full border border-black">
-                <AppIcon name="add" :size="14" />
-                <span class="hidden sm:inline">Añadir</span>
-            </button> -->
+        <button type="button" @click="modalCodigo = true"
+            class="group flex min-h-[44px] w-full cursor-pointer items-center justify-center gap-2 self-stretch rounded-2xl border-2 border-[#0D291C] bg-[#0D291C] px-5 py-3 text-sm font-extrabold text-[#7FD344] shadow-[0_3px_0_#051510] transition-all duration-200 hover:bg-[#132e21] hover:shadow-[0_4px_12px_rgba(13,41,28,0.18)] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[#7FD344]/30 active:translate-y-[2px] active:shadow-[0_1px_0_#051510] sm:min-h-0 sm:w-auto sm:self-end sm:rounded-full sm:px-4 sm:py-2.5">
+            <span
+                class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#7FD344] text-[#0D291C] motion-safe:transition-transform motion-safe:duration-200 motion-safe:group-hover:rotate-90">
+                <AppIcon name="add" :size="15" />
+            </span>
+            <span>Añadir mensualidad</span>
+        </button>
 
         <!-- RF-038: Grid responsive de mensualidades del cliente logueado -->
         <!-- Grid -->
@@ -267,8 +270,8 @@
             </div>
         </div>
 
-        <!-- RF-038: Modal para vincular una nueva mensualidad mediante código (caso Notaría: pagador gestiona varias mensualidades) -->
-        <!-- ───────────────── MODAL: AÑADIR CÓDIGO ───────────────── -->
+        <!-- RF-038: Modal para agregar una nueva mensualidad (caso Notaría: pagador gestiona varias mensualidades) -->
+        <!-- ───────────────── MODAL: AÑADIR MENSUALIDAD ───────────────── -->
         <ModalCodigoMensualidad v-model="modalCodigo" @confirmado="cargarMisMensualidades" />
 
         <!-- RF-024, RF-025, RF-026, RF-033, RF-034: Modal de pago que permite renovar mensualidad, seleccionar sede, elegir plan (mensual/quincena/tarjeta), indicar fecha de inicio y completar datos de facturación electrónica -->
